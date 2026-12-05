@@ -2,7 +2,7 @@
 //    A chave "publishable" é pública por natureza: quem protege os dados é a RLS do banco.
 const erro = document.getElementById('erro');
 function mostrarErro(error) {
-  erro.textContent = error ? (error.message || String(error)) : '';
+  erro.textContent = error ? error.message || String(error) : '';
 }
 if (!window.CONFIG) throw mostrarErro('Faltou o config.js. Copie config.example.js para config.js e preencha.');
 
@@ -35,7 +35,8 @@ db.auth.onAuthStateChange((_evento, sessao) => {
   const email = sessao ? sessao.user.email : '';
   document.getElementById('quem').textContent = email;
   document.getElementById('avatar').textContent = email.charAt(0).toUpperCase();
-  if (sessao) setTimeout(carregar, 0); // fora do callback, como a doc do Supabase recomenda
+  if (sessao)
+    setTimeout(carregar, 0); // fora do callback, como a doc do Supabase recomenda
   else lista.replaceChildren();
 });
 
