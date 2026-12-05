@@ -1,0 +1,40 @@
+{
+  "name": "supatasks",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lista de tarefas em HTML, CSS e JavaScript puro com Supabase (Auth, Postgres e Row Level Security). Só um administrador acessa.",
+  "author": "Guilherme Corcelli",
+  "license": "MIT",
+  "homepage": "https://github.com/Corcelliz/supatasks#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Corcelliz/supatasks.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Corcelliz/supatasks/issues"
+  },
+  "keywords": [
+    "supabase",
+    "postgres",
+    "row-level-security",
+    "vanilla-js",
+    "todo",
+    "portfolio"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "node --test",
+    "check": "npm run lint && npm run format:check && npm test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.2"
+  }
+}
